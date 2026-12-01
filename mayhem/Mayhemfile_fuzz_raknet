@@ -1,0 +1,11 @@
+project: savantenvs/open.mp
+target: fuzz_raknet
+
+cmds:
+  - cmd: /mayhem/fuzz_raknet
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_raknet/testsuite
